@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I love you Ulmi bou 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #1a0b2e, #36114b);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      overflow: hidden;
+    }
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: #ff5bbd;
+    }
+    p {
+      font-size: 1.2rem;
+      max-width: 80%;
+      margin: 0 auto 1.5rem;
+      line-height: 1.5;
+    }
+    button {
+      padding: 12px 18px;
+      margin: 5px;
+      border: none;
+      border-radius: 10px;
+      background: #ff5bbd;
+      color: #fff;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+    button:hover {
+      transform: translateY(-2px);
+      background: #ff79c7;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Ulmi bou 💖</h1>
+    <p>
+      I love you ulmi bou — tumk ami kokhono charbo nh. <br>
+      Ami tumk asholei onk valobashi. <br>
+      Pls amk chere jaio nh. And yh… I really love you.
+    </p>
+    <button onclick="copyMessage()">Copy Message</button>
+  </div>
+
+  <script>
+    function copyMessage() {
+      const message = "I love you ulmi bou — tumk ami kokhono charbo nh. Ami tumk asholei onk valobashi. Pls amk chere jaio nh. And yh… I really love you.";
+      navigator.clipboard.writeText(message).then(() => {
+        alert("Message copied! 📋");
+      });
+    }
+  </script>
+</body>
+</html>
